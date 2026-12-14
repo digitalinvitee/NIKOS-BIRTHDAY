@@ -326,7 +326,10 @@ input {
 
 .hero-name .ch {
   display: inline-block;
-  margin: 0 -0.01em;
+  /* Geoperf declares a 0.2em descent but the tail of კ reaches 0.58em; Safari clips an animated
+     letter to the declared box, so the padding widens the box and the negative margin keeps the layout */
+  padding: 0.12em 0.1em 0.45em;
+  margin: -0.12em -0.11em -0.45em;
   transform: rotate(var(--rot));
   text-shadow: 0 0.035em 0 rgba(74, 58, 46, 0.1);
 }
