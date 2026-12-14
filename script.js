@@ -21,12 +21,35 @@ intro.addEventListener('click', () => {
   if (intro.classList.contains('opening')) return;
 
   intro.classList.add('opening');
+  setSound(window.NikoMusic.play());
   setTimeout(() => document.body.classList.add('opened'), 850);
   document.body.classList.remove('locked');
   window.scrollTo(0, 0);
 
   setTimeout(() => intro.remove(), 1800);
 }, { once: true });
+
+
+// ==========================================
+// SOUND BUTTON
+// ==========================================
+
+const soundBtn = document.getElementById('sound');
+
+function setSound(on) {
+  soundBtn.classList.toggle('on', on);
+  soundBtn.setAttribute('aria-pressed', String(on));
+  soundBtn.setAttribute('aria-label', on ? 'მუსიკის გამორთვა' : 'მუსიკის ჩართვა');
+}
+
+soundBtn.addEventListener('click', () => {
+  if (window.NikoMusic.playing) {
+    window.NikoMusic.pause();
+    setSound(false);
+  } else {
+    setSound(window.NikoMusic.play());
+  }
+});
 
 
 // ==========================================

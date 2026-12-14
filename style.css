@@ -1077,6 +1077,108 @@ body:not(.opened) .twinkle {
 
 
 /* ==========================================
+   SOUND BUTTON
+========================================== */
+
+.sound {
+  position: fixed;
+  left: max(12px, calc(50vw - var(--col) / 2 + 12px));
+  bottom: max(14px, env(safe-area-inset-bottom));
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1.5px solid rgba(176, 80, 75, 0.45);
+  border-radius: 50%;
+  background: rgba(255, 250, 241, 0.92);
+  box-shadow: 0 4px 14px rgba(74, 58, 46, 0.14);
+  color: var(--red);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: opacity 0.5s ease, transform 0.2s ease;
+}
+
+body:not(.opened) .sound {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.sound:active {
+  transform: scale(0.94);
+}
+
+.sound:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+.sound-note {
+  grid-area: 1 / 1;
+  width: 20px;
+  height: 20px;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+/* muted: the note sits under a soft slash */
+.sound:not(.on)::after {
+  content: "";
+  grid-area: 1 / 1;
+  width: 24px;
+  height: 1.8px;
+  border-radius: 2px;
+  background: currentColor;
+  transform: rotate(-45deg);
+}
+
+.sound:not(.on) .sound-note {
+  opacity: 0.6;
+}
+
+/* playing: three little bars dance where the note was */
+.sound-bars {
+  grid-area: 1 / 1;
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 16px;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.sound-bars i {
+  width: 3px;
+  height: 100%;
+  border-radius: 2px;
+  background: currentColor;
+  transform-origin: bottom;
+  animation: bar 1.15s ease-in-out infinite;
+}
+
+.sound-bars i:nth-child(2) { animation-delay: -0.4s; background: var(--mustard); }
+.sound-bars i:nth-child(3) { animation-delay: -0.8s; background: var(--blue); }
+
+.sound.on .sound-note {
+  opacity: 0;
+  transform: scale(0.6);
+}
+
+.sound.on .sound-bars {
+  opacity: 1;
+}
+
+@keyframes bar {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sound-bars i { animation: none; transform: scaleY(0.7); }
+}
+
+
+/* ==========================================
    REVEAL
 ========================================== */
 
