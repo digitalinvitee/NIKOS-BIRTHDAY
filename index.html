@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="ka">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f9e7d0">
+
+  <title>ნიკო ხდება 1 წლის</title>
+  <meta name="description" content="ნიკოს პირველი დაბადების დღე · 18 ივლისი, 2027 · 15:00">
+
+  <meta property="og:title" content="ნიკო ხდება 1 წლის">
+  <meta property="og:description" content="18 ივლისი, 2027 · 15:00 · გასართობი ცენტრი, თბილისი">
+  <meta property="og:image" content="https://digitalinvitee.github.io/NIKOS-BIRTHDAY/img/og.jpg">
+  <meta property="og:url" content="https://digitalinvitee.github.io/NIKOS-BIRTHDAY/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="fonts/geoperf.otf" as="font" type="font/otf" crossorigin>
+  <link rel="preload" href="img/envelope.webp" as="image">
+  <link rel="preload" href="img/hero-top.webp" as="image">
+  <link rel="preload" href="img/hero-bot.webp" as="image">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="locked">
+
+  <!-- ENVELOPE INTRO: the whole screen opens it; the glow marks the wax seal -->
+  <button class="intro" id="intro" type="button" aria-label="გახსენით მოსაწვევი">
+    <span class="env-stage">
+      <span class="env-photo"></span>
+      <span class="intro-to">ნიკოს პატარა დღესასწაული</span>
+      <span class="intro-hint">შეეხეთ ბეჭედს გასახსნელად</span>
+    </span>
+  </button>
+
+
+  <nav class="pager" aria-label="გვერდები">
+    <a href="#hero" class="active" aria-label="მთავარი"></a>
+    <a href="#letter" aria-label="მოსაწვევი"></a>
+    <a href="#details" aria-label="დეტალები"></a>
+    <a href="#program" aria-label="პროგრამა"></a>
+    <a href="#countdown" aria-label="დარჩენილი დრო"></a>
+    <a href="#rsvp" aria-label="დასწრება"></a>
+  </nav>
+
+
+  <main class="book">
+
+    <!-- HERO -->
+    <section class="sec sec-hero" id="hero">
+      <div class="copy hero-copy">
+        <!-- circus ribbon banner -->
+        <div class="ribbon" role="text" aria-label="გიწვევთ">
+          <svg viewBox="0 0 320 72" aria-hidden="true">
+            <defs>
+              <pattern id="ribbonDots" width="10" height="10" patternUnits="userSpaceOnUse">
+                <circle cx="3" cy="3" r="1.2" fill="#fbeee0" opacity="0.8"/>
+                <circle cx="8" cy="8" r="1.2" fill="#fbeee0" opacity="0.8"/>
+              </pattern>
+              <filter id="ribbonRough" x="-5%" y="-10%" width="110%" height="120%">
+                <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="7"/>
+                <feDisplacementMap in="SourceGraphic" scale="2.4"/>
+              </filter>
+              <path id="ribbonArc" d="M58,38 Q160,20 262,38"/>
+            </defs>
+            <g filter="url(#ribbonRough)">
+              <path class="r-tail" d="M4,26 L62,26 L62,64 L4,64 L19,45 Z"/>
+              <path class="r-tail" d="M316,26 L258,26 L258,64 L316,64 L301,45 Z"/>
+              <path d="M4,26 L62,26 L62,64 L4,64 L19,45 Z M316,26 L258,26 L258,64 L316,64 L301,45 Z" fill="url(#ribbonDots)"/>
+              <path class="r-fold" d="M44,56 L62,56 L62,64 Z"/>
+              <path class="r-fold" d="M276,56 L258,56 L258,64 Z"/>
+              <path class="r-band" d="M44,18 Q160,2 276,18 L276,56 Q160,40 44,56 Z"/>
+              <path d="M44,18 Q160,2 276,18 L276,56 Q160,40 44,56 Z" fill="url(#ribbonDots)" opacity="0.55"/>
+            </g>
+            <text class="r-text" dominant-baseline="middle"><textPath href="#ribbonArc" startOffset="50%" text-anchor="middle">გიწვევთ</textPath></text>
+          </svg>
+        </div>
+
+        <!-- the name: one colour per bunting flag, dropped in one by one -->
+        <div class="name-wrap">
+          <h1 class="hero-name" aria-label="ნიკო">
+            <span class="ch" style="--i:0;--rot:-5deg" aria-hidden="true">ნ</span><span class="ch" style="--i:1;--rot:4deg" aria-hidden="true">ი</span><span class="ch" style="--i:2;--rot:-3deg" aria-hidden="true">კ</span><span class="ch" style="--i:3;--rot:5deg" aria-hidden="true">ო</span>
+          </h1>
+          <span class="twinkle t1" aria-hidden="true">✦</span>
+          <span class="twinkle t2" aria-hidden="true">✦</span>
+          <span class="twinkle t3" aria-hidden="true">✦</span>
+          <span class="twinkle t4" aria-hidden="true">✦</span>
+        </div>
+
+        <p class="hero-turns">
+          <span>ხდება</span>
+          <span class="balloon" role="img" aria-label="1">
+            <svg viewBox="0 0 60 96" aria-hidden="true">
+              <defs>
+                <radialGradient id="balloonFill" cx="36%" cy="30%" r="78%">
+                  <stop offset="0" stop-color="#ecd08c"/>
+                  <stop offset="0.6" stop-color="#c99c45"/>
+                  <stop offset="1" stop-color="#a5782a"/>
+                </radialGradient>
+              </defs>
+              <path d="M30,4 C46,4 56,17 56,32 C56,49 42,62 30,64 C18,62 4,49 4,32 C4,17 14,4 30,4 Z" fill="url(#balloonFill)"/>
+              <ellipse cx="19" cy="19" rx="4.5" ry="8" fill="#fff" opacity="0.38" transform="rotate(28 19 19)"/>
+              <path d="M26,64 L34,64 L30,69 Z" fill="#a5782a"/>
+              <path d="M30,69 C23,76 37,82 29,95" stroke="#8d7a68" stroke-width="1.1" fill="none" stroke-linecap="round"/>
+              <text class="b-num" x="30" y="36" text-anchor="middle" dominant-baseline="middle">1</text>
+            </svg>
+          </span>
+          <span>წლის</span>
+        </p>
+
+        <div class="date-line reveal" aria-label="18 ივლისი, 2027">
+          <span class="side">ივლისი</span>
+          <span class="day">18</span>
+          <span class="side">2027</span>
+        </div>
+      </div>
+
+      <a class="scroll-hint" href="#letter" aria-label="ქვემოთ">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      </a>
+    </section>
+
+
+    <!-- LETTER -->
+    <section class="sec sec-letter" id="letter">
+      <div class="copy narrow">
+        <p class="label reveal">მოსაწვევი</p>
+
+        <h2 class="title reveal">ჩვენი პატარა ნიკო უკვე ერთი წლის ხდება</h2>
+
+        <div class="stars reveal" aria-hidden="true">✦ ✦ ✦</div>
+
+        <p class="body reveal">ძვირფასო ოჯახო და მეგობრებო, გელოდებით ერთად აღვნიშნოთ ეს ბედნიერი დღე.</p>
+
+        <p class="sign reveal">სიყვარულით, ნიკოს ოჯახი</p>
+      </div>
+    </section>
+
+
+    <!-- DETAILS: a little circus ticket -->
+    <section class="sec sec-details" id="details">
+      <div class="copy">
+        <h2 class="title reveal">როდის და სად</h2>
+
+        <div class="ticket-wrap reveal">
+          <div class="ticket">
+            <div class="ticket-main">
+              <p class="ticket-kicker"><span aria-hidden="true">✦</span> მოსაწვევი ბილეთი <span aria-hidden="true">✦</span></p>
+              <p class="ticket-weekday">კვირა</p>
+              <p class="ticket-day">18</p>
+              <p class="ticket-month">ივლისი, 2027</p>
+            </div>
+
+            <div class="ticket-stub">
+              <div>
+                <span class="ticket-label">დასაწყისი</span>
+                <span class="ticket-time">15:00</span>
+              </div>
+              <div>
+                <span class="ticket-label">ადგილი</span>
+                <span class="ticket-place">გასართობი ცენტრი</span>
+                <span class="ticket-city">თბილისი</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PROGRAMME -->
+    <section class="sec sec-program" id="program">
+      <div class="copy">
+        <p class="label reveal">დღის პროგრამა</p>
+        <h2 class="title reveal">რა ელით ბავშვებს</h2>
+
+        <ol class="program reveal">
+          <li>
+            <img src="img/icon-teddy.webp" alt="" aria-hidden="true">
+            <time>15:00</time>
+            <div>
+              <h3>შეხვედრა</h3>
+              <p>ვხვდებით სტუმრებს, ბავშვები ეცნობიან სათამაშო ზონას</p>
+            </div>
+          </li>
+          <li>
+            <img src="img/icon-carousel.webp" alt="" aria-hidden="true">
+            <time>15:30</time>
+            <div>
+              <h3>ცირკის შოუ</h3>
+              <p>ანიმატორები, ბუშტები და მხიარული თამაშები</p>
+            </div>
+          </li>
+          <li>
+            <img src="img/icon-ball.webp" alt="" aria-hidden="true">
+            <time>16:30</time>
+            <div>
+              <h3>თავისუფალი თამაში</h3>
+              <p>გასართობი ცენტრის სათამაშო ზონა მთლიანად ბავშვებისაა</p>
+            </div>
+          </li>
+          <li>
+            <img src="img/icon-cake.webp" alt="" aria-hidden="true">
+            <time>17:00</time>
+            <div>
+              <h3>ნიკოს ტორტი</h3>
+              <p>პირველი სანთელი, სიმღერა და ბევრი ფოტო</p>
+            </div>
+          </li>
+          <li>
+            <img src="img/icon-gifts.webp" alt="" aria-hidden="true">
+            <time>17:30</time>
+            <div>
+              <h3>პატარა საჩუქრები</h3>
+              <p>ყველა პატარა სტუმარს თავისი საჩუქარი ელოდება</p>
+            </div>
+          </li>
+        </ol>
+
+        <p class="parents-note reveal"><b>მშობლებს:</b> სათამაშო ზონისთვის ბავშვებს წინდები და კომფორტული ტანსაცმელი გამოადგებათ.</p>
+      </div>
+    </section>
+
+
+    <!-- COUNTDOWN -->
+    <section class="sec sec-cake" id="countdown">
+      <div class="copy">
+        <p class="label reveal">დღესასწაულამდე დარჩა</p>
+
+        <div class="countdown reveal" id="clock">
+          <div><strong id="cdDays">00</strong><span>დღე</span></div>
+          <div><strong id="cdHours">00</strong><span>საათი</span></div>
+          <div><strong id="cdMinutes">00</strong><span>წუთი</span></div>
+          <div><strong id="cdSeconds">00</strong><span>წამი</span></div>
+        </div>
+
+        <p class="cake-note reveal">პირველი სანთელი უკვე გელოდებათ</p>
+      </div>
+    </section>
+
+
+    <!-- RSVP -->
+    <section class="sec sec-rsvp" id="rsvp">
+      <form class="copy rsvp-form" id="rsvpForm" novalidate>
+        <h2 class="title reveal">მოხვალთ?</h2>
+        <p class="deadline reveal">გთხოვთ, გვიპასუხოთ <b>10 ივლისამდე</b></p>
+
+        <div class="form reveal">
+          <input class="name-input" id="name" name="name" type="text" autocomplete="name" placeholder="სახელი და გვარი" aria-label="სახელი და გვარი" required>
+
+          <div class="answer" role="radiogroup" aria-label="დასწრება">
+            <label class="chip">
+              <input type="radio" name="attendance" value="yes">
+              <span><img src="img/icon-carousel.webp" alt="" aria-hidden="true">მოვალ</span>
+            </label>
+            <label class="chip">
+              <input type="radio" name="attendance" value="no">
+              <span><img src="img/icon-teddy.webp" alt="" aria-hidden="true">ვერ მოვალ</span>
+            </label>
+          </div>
+
+          <div class="party" id="party" hidden>
+            <div class="counter">
+              <span class="counter-label" id="adultsLabel">უფროსი</span>
+              <div class="counter-ctrl" data-counter="adults" data-min="1" data-max="6" role="group" aria-labelledby="adultsLabel">
+                <button type="button" data-step="-1" aria-label="ერთით ნაკლები">−</button>
+                <output id="adults" aria-live="polite">1</output>
+                <button type="button" data-step="1" aria-label="ერთით მეტი">+</button>
+              </div>
+            </div>
+            <div class="counter">
+              <span class="counter-label" id="kidsLabel">ბავშვი</span>
+              <div class="counter-ctrl" data-counter="kids" data-min="0" role="group" aria-labelledby="kidsLabel">
+                <button type="button" data-step="-1" aria-label="ერთით ნაკლები">−</button>
+                <output id="kids" aria-live="polite">0</output>
+                <button type="button" data-step="1" aria-label="ერთით მეტი">+</button>
+              </div>
+            </div>
+            <p class="kids-note">ერთ მოსაწვევზე — მაქსიმუმ <b><span class="max-kids">2</span> ბავშვი</b></p>
+          </div>
+
+          <button class="btn submit" type="submit">გაგზავნა</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </section>
+
+
+    <footer class="end">
+      <p class="end-title">გელოდებით!</p>
+      <a class="credit" href="https://invitee.ge/" target="_blank" rel="noopener">Created by <b>INVITÉ</b> Studio</a>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
